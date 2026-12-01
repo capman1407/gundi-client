@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "com.gundi.client.mixin.lithium",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.gundi.client.MixinPlugin",
+  "client": [
+    "ChunkAwareBlockCollisionSweeperMixin",
+    "LithiumEntityCollisionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

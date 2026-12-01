@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "name": "Gundi Client",
+  "id": "gundi-client",
+  "version": "${version}",
+  "description": "Gundi Client - a utility mod based on Meteor Client.",
+  "authors": [
+    "Gundi"
+  ],
+  "contributors": [
+    "MineGame159 (Meteor Client)",
+    "squidoodly (Meteor Client)",
+    "seasnail (Meteor Client)"
+  ],
+  "license": "GPL-3.0",
+  "icon": "assets/gundi-client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gundi.client.GundiClient"
+    ],
+    "modmenu": [
+      "com.gundi.client.modintegration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "gundi-client.mixins.json",
+    "gundi-client-baritone.mixins.json",
+    "gundi-client-indigo.mixins.json",
+    "gundi-client-sodium.mixins.json",
+    "gundi-client-lithium.mixins.json",
+    "gundi-client-viafabricplus.mixins.json"
+  ],
+  "accessWidener": "gundi-client.accesswidener",
+  "custom": {
+    "gundi-client:build_number": "${build_number}",
+    "gundi-client:color": "0,200,255",
+    "gundi-client:commit": "${commit}",
+    "badoptimizations:cache_hooks": {
+      "lightmap": "com.gundi.client.modintegration.BadOptimizationsHook"
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${minecraft_version}"],
+    "fabricloader": ">=${loader_version}"
+  },
+  "breaks": {
+    "optifabric": "*",
+    "feather": "*",
+    "origins": "*",
+    "sodium": "<0.8.7",
+    "morechathistory": "*",
+    "lithium": "<0.21.3"
+  }
+}

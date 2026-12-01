@@ -1,0 +1,24 @@
+# Build output and local runs
+.gradle
+build
+out
+bin
+run
+logs
+
+# IDEs and OS files
+.idea/
+.settings
+.project
+.classpath
+*.iws
+*.ipr
+*.iml
+*.DS_Store
+
+# Development notes and tools (kept locally, never published)
+.claude/
+CLAUDE.md
+design/
+docs/research/
+docs/ADDING_FEATURES.md
